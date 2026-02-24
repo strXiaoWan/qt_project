@@ -1,0 +1,10 @@
+release/main.o
+release/mainwindow.o
+release/AppEvent.o
+release/CapacitorCompensationModel.o
+release/CapacitorCompensationSetupWidget.o
+release/CommonUtils.o
+release/moc_mainwindow.o
+release/moc_AppEvent.o
+release/moc_CapacitorCompensationModel.o
+release/moc_CapacitorCompensationSetupWidget.o

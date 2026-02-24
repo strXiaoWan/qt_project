@@ -1,0 +1,25 @@
+{
+    "ModeSetup": {
+        "autoBoost": false,
+        "tuneEnd": 300,
+        "tuneStart": 30,
+        "workMode": true
+    },
+    "RatioSetup": {
+        "highVoltageRatio": 10,
+        "testHighPressureRatio": 300,
+        "testLowPressureRatio": 30
+    },
+    "TestSetup": {
+        "overvoltage": 1000,
+        "testVoltage": 40,
+        "timingMinutes": 3,
+        "timingSecond": 60
+    },
+    "TuningSetup": {
+        "inputCurrent": 60,
+        "outputCurrent": 60,
+        "temperatureI": 100,
+        "temperatureII": 100
+    }
+}

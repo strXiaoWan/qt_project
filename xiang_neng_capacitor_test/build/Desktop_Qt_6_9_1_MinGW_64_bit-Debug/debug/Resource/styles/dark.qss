@@ -1,0 +1,162 @@
+/* === 主窗口样式 === */
+QMainWindow {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    font-family: "Segoe UI";
+    font-size: 14px;
+}
+
+/* === 按钮样式 === */
+QPushButton {
+    background-color: #404040;
+    color: #ffffff;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-weight: bold;
+    outline: none;
+}
+
+QPushButton:hover {
+    background-color: #505050;
+    border: 1px solid #666666;
+}
+
+QPushButton:pressed {
+    background-color: #606060;
+}
+
+QPushButton:disabled {
+    background-color: #303030;
+    color: #888888;
+    border: 1px solid #444444;
+}
+
+/* === 输入框样式 === */
+QLineEdit, QTextEdit, QPlainTextEdit {
+    background-color: #353535;
+    color: #ffffff;
+    border: 1px solid #555555;
+    border-radius: 3px;
+    padding: 6px 8px;
+    selection-background-color: #0078d4;
+}
+
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus {
+    border: 1px solid #0078d4;
+}
+
+/* === 复选框和单选按钮 === */
+QCheckBox, QRadioButton {
+    color: #ffffff;
+    spacing: 8px;
+}
+
+QCheckBox::indicator, QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+}
+
+QCheckBox::indicator:unchecked {
+    border: 1px solid #555555;
+    background-color: #404040;
+    border-radius: 2px;
+}
+
+QCheckBox::indicator:checked {
+    border: 1px solid #0078d4;
+    background-color: #0078d4;
+    border-radius: 2px;
+    image: url(:/icons/checkmark.png);
+}
+
+/* === 进度条样式 === */
+QProgressBar {
+    border: 1px solid #555555;
+    border-radius: 4px;
+    background-color: #404040;
+    text-align: center;
+    color: #ffffff;
+}
+
+QProgressBar::chunk {
+    background-color: #0078d4;
+    border-radius: 3px;
+}
+
+/* === 滑块样式 === */
+QSlider::groove:horizontal {
+    border: 1px solid #555555;
+    height: 4px;
+    background-color: #404040;
+    border-radius: 2px;
+}
+
+QSlider::handle:horizontal {
+    background-color: #0078d4;
+    border: 1px solid #005a9e;
+    width: 16px;
+    margin: -6px 0;
+    border-radius: 8px;
+}
+
+/* === 菜单栏样式 === */
+QMenuBar {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    border-bottom: 1px solid #404040;
+}
+
+QMenuBar::item {
+    padding: 6px 12px;
+    background-color: transparent;
+}
+
+QMenuBar::item:selected {
+    background-color: #404040;
+}
+
+QMenu {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    border: 1px solid #404040;
+}
+
+QMenu::item {
+    padding: 6px 24px 6px 12px;
+}
+
+QMenu::item:selected {
+    background-color: #0078d4;
+}
+
+/* === 工具栏样式 === */
+QToolBar {
+    background-color: #2b2b2b;
+    border: none;
+    spacing: 4px;
+    padding: 4px;
+}
+
+QToolButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    padding: 6px;
+}
+
+QToolButton:hover {
+    background-color: #404040;
+    border: 1px solid #555555;
+}
+
+QToolButton:pressed {
+    background-color: #505050;
+}
+
+/* === 状态栏样式 === */
+QStatusBar {
+    background-color: #2b2b2b;
+    color: #cccccc;
+    border-top: 1px solid #404040;
+}

@@ -1,0 +1,4 @@
+打开Qt 6.3.0 (MinGW 11.2.0 64-bit)
+（1）c:
+（2）cd C:\Users\P15v\Desktop\QTSoftware\QTcpServer
+（3）windeployqt QTcpServer.exe

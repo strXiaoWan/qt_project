@@ -1,0 +1,10 @@
+debug/main.o
+debug/mainwindow.o
+debug/AppEvent.o
+debug/CapacitorCompensationModel.o
+debug/CapacitorCompensationSetupWidget.o
+debug/CommonUtils.o
+debug/moc_mainwindow.o
+debug/moc_AppEvent.o
+debug/moc_CapacitorCompensationModel.o
+debug/moc_CapacitorCompensationSetupWidget.o

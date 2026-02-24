@@ -1,0 +1,23 @@
+/* === 浅色主题 === */
+QMainWindow {
+    background-color: #ffffff;
+    color: #333333;
+    font-family: "Segoe UI";
+    font-size: 14px;
+}
+
+QPushButton {
+    background-color: #f0f0f0;
+    color: #333333;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 8px 16px;
+}
+
+QPushButton:hover {
+    background-color: #e0e0e0;
+}
+
+QPushButton:pressed {
+    background-color: #d0d0d0;
+}

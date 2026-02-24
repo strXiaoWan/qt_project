@@ -1,0 +1,39 @@
+{
+  "NetworkSettings": {
+    "localIP": "192.168.1.88",
+    "localPort": 1888,
+    "partialDischargeIP": "192.168.1.100",
+    "partialDischargePort": 1024,
+    "sevenInchRecorderIP": "192.168.1.134",
+    "sevenInchRecorderPort": 3000,
+    "powerMeterIP": "192.168.12.60",
+    "powerMeterPort": 45454,
+    "ioIPI": "192.168.1.12",
+    "ioPortI": 502,
+    "ioIPII": "192.168.1.13",
+    "ioPortII": 502,
+    "ioIPIII": "192.168.1.14",
+    "ioPortIII": 502
+  },
+  "SerialSettings": {
+    "variableFrequencyPowertCom": "COM3",
+    "highVoltageBoxCom":"COM2"
+  },
+  "LanguageSettings": { 
+
+  },
+  "DatetimeSettings": {
+
+  },
+  "WebServerSettings": {
+    "ip": "127.0.0.1",
+    "port": 8080
+  },
+  "DatabaseServiceSettings": {
+    "ip": "127.0.0.1",
+    "port": 3306,
+    "dbName": "db_name",
+    "user": "root",
+    "password": "123456"
+  }
+}

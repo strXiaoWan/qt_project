@@ -1,0 +1,16 @@
+********************电容调试程序***************
+
+=========VSCode 代码对齐=======
+1、Shift + Alt + F：全文档格式化对齐（Windows/Linux）
+2、Ctrl + K + F：选中部分代码格式化（Windows/Linux）
+
+=========解决直接可执行程序报错===========
+运行报错 "无法定位程序输入点 _Z13comparesEqualRK10QJsonValueS1 于动态链接库" 
+解决方法：windeployqt
+（1）c:
+（2）cd C:\Users\P15v\Desktop\QtProject6_9\xiang_neng_upper_computer\build\Desktop_Qt_6_9_1_MinGW_64_bit-Debug\debug
+（3）windeployqt UpperComputer.exe
+
+
+
+

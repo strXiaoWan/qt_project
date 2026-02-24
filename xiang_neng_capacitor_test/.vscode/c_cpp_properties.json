@@ -1,0 +1,35 @@
+{
+  /*
+    * 多种环境混合开发，使用qtcreator开发QT程序，同时使用vs code打开相同的工程代码，在vs code中编辑代码、补全代码，在qtcreator中编译、运行、调试、分析。
+    *同时这种方式还能用到visual studio上，使用qtcreator开发，使用vs 调试，多种工具组合使用，融合所有工具的优点。
+    这种方法以Qt开发进行演示，实际这种方法可适用于绝大部分开发工作和各种语言。
+    注意：VSCode需要c_cpp_properties.json文件，该文件用于配置VSCode的C/C++插件，以便正确地识别和解析C/C++代码。
+    注意：该.vscode文件夹，需要放在自己的Qt工程根目录下，否则VSCode进行Qt混合编程。
+    注意：该文件中的配置项需要根据实际情况进行修改，包括编译器路径、包含目录等。
+  */
+
+  "configurations": [
+    {
+      "name": "Qt-MinGW-8.1.0",  //配置名称
+      "compilerPath": "D:\\MinGW\\mingw64\\bin\\g++.exe", //编译器路径。 这个不配置VS Code，只能进行基本的语法高亮，代码补全和智能感知功能会很有限 （Qt 安装中没有包含 GCC/G++ 编译器！这是一个常见的情况。需自己下载一个）(x86_64-w64-mingw32-g++.exe  g++.exe)
+      "intelliSenseMode": "gcc-x64", //智能感知模式
+      "includePath": [  //包含路径
+        "C:\\Users\\P15v\\Desktop\\QtProject6_9\\xiang_neng_capacitor_test\\**",    // 主源代码目录（填写自己Qt项目所在路径）
+        "D:\\Qt6\\6.9.1\\mingw_64\\include\\**", // （填写QtMinGW的incude所在路径）
+        "D:\\Qt6\\6.9.1\\mingw_64\\lib\\**" //（填写QtMinGW的lib所在路径）
+      ],
+      "defines": [//预定义宏
+        "QT_CORE_LIB",
+        "QT_GUI_LIB", 
+        "QT_WIDGETS_LIB",
+        "QT_NETWORK_LIB",
+        "QT_SQL_LIB"
+      ],
+      "cStandard": "c17",   //C标准
+      "cppStandard": "c++17"  //C++标准
+    }
+
+  ],
+    
+  "version": 4
+}
